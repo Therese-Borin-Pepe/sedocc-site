@@ -1,5 +1,14 @@
 [
   {
+    "id": "retour-journee-oscar-2026",
+    "title": "Retour sur la journée de la filière OSCAR",
+    "date": "27 novembre 2026",
+    "image": "images/evenements/congres-filiere-oscar-2026.jpg",
+    "content": "<p>J'ai eu l'occasion de représenter notre association lors de la journée de la filière OSCAR, qui s'est tenue récemment. Ce fut un moment très enrichissant, marqué notamment par les encouragements du médecin du centre de référence envers nos actions, et envers la filière Oscar.</p><p>Un moment émouvant, qui récompense des années de travail.</p><p>Ces marques de soutien sont une belle reconnaissance de l'engagement de chacune et de chacun d'entre vous au quotidien. C'est donc avec beaucoup d'enthousiasme que nous poursuivons nos initiatives.</p>",
+    "link": "evenement.html?id=congres-filiere-oscar-2026",
+    "linkLabel": "Voir l'évènement"
+  },
+  {
     "id": "goodies-boutique",
     "title": "Nouveauté : des goodies Sed'Occ France sont disponibles !",
     "date": "5 novembre 2026",
