@@ -3803,7 +3803,8 @@ let visuelPhoto = null;
 // Logos partenaires/organismes pouvant être ajoutés en option sur le visuel.
 // Pour ajouter un logo : mettre le fichier dans images/partners/ puis ajouter une ligne ici.
 const PARTNER_LOGO_OPTIONS = [
-    { key: 'maladies-rares', label: 'Maladies Rares Occitanie', src: 'images/partners/maladies-rares.jpg' }
+    { key: 'maladies-rares', label: 'Maladies Rares Occitanie', src: 'images/partners/maladies-rares.jpg' },
+    { key: 'clinique-monie', label: 'Clinique Monié', src: 'images/partners/clinique-monie.jpg' }
 ];
 const partnerLogoImages = {};
 
@@ -4359,7 +4360,7 @@ function drawVisuel(ctx, fmt, style) {
     // au-dessus de ce point d'ancrage) reste toujours sous le texte, pas seulement son point d'ancrage.
     const footerBase = Math.max(H - padY * 0.45, contentBottomY + (decorCafeOn ? decorRowGap : 0) + 118 * scale);
     if (activePartnerLogos.length) {
-        const logoH = 55 * scale;
+        const logoH = 80 * scale;
         const gap2 = 36 * scale;
         const widths = activePartnerLogos.map(function(p) {
             const img = partnerLogoImages[p.key];
@@ -4367,9 +4368,23 @@ function drawVisuel(ctx, fmt, style) {
         });
         const totalW2 = widths.reduce(function(a, b) { return a + b; }, 0) + gap2 * (activePartnerLogos.length - 1);
         let lx2 = (W - totalW2) / 2;
-        const logoRowY = footerBase - footerReserve - logoH;
+        // Grossi (95*scale au lieu de 55*scale), le logo partenaire peut remonter assez haut pour
+        // chevaucher le contenu (titre/date/lieu/lien) quand celui-ci est court : on le contraint
+        // donc à toujours rester sous le contenu, avec une marge, plutôt que sous le seul footer.
+        const logoRowY = Math.max(footerBase - footerReserve - logoH, contentBottomY + 24 * scale);
         activePartnerLogos.forEach(function(p, i) {
             const img = partnerLogoImages[p.key];
+            // Petit halo doux (vert/sarcelle) derrière chaque logo partenaire, pour lui donner
+            // un peu plus de présence sans que le logo ne se perde dans le fond pêche du visuel.
+            const haloCx = lx2 + widths[i] / 2, haloCy = logoRowY + logoH / 2;
+            const haloR = Math.max(widths[i], logoH) * 0.85;
+            const halo = ctx.createRadialGradient(haloCx, haloCy, haloR * 0.2, haloCx, haloCy, haloR);
+            halo.addColorStop(0, 'rgba(70, 170, 140, 0.28)');
+            halo.addColorStop(1, 'rgba(70, 170, 140, 0)');
+            ctx.fillStyle = halo;
+            ctx.beginPath();
+            ctx.arc(haloCx, haloCy, haloR, 0, Math.PI * 2);
+            ctx.fill();
             ctx.drawImage(img, lx2, logoRowY, widths[i], logoH);
             lx2 += widths[i] + gap2;
         });
