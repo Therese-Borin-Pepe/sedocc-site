@@ -49,6 +49,14 @@
     "content": "<p>Sed'Occ France participe à la Journée des Associations organisée par la Clinique Monié. Venez nous rencontrer&nbsp;!</p><p><strong>Jeudi 10 décembre 2026, de 10h à 14h</strong></p><p><strong>Clinique Monié</strong><br>Villefranche-de-Lauragais</p><p>En savoir plus sur la Clinique Monié : <a href=\"https://clinique-monie.fr/\" target=\"_blank\">clinique-monie.fr</a></p>"
   },
   {
+    "id": "journee-transition-ado-adulte-2026",
+    "title": "Journée Transition Ado-Adulte",
+    "date": "5 décembre 2026",
+    "highlight": true,
+    "image": "images/evenements/journee-transition-ado-adulte-5-decembre-2026.jpg",
+    "content": "<p>L'équipe « transition ado-adulte » de la Plateforme d'Expertise Maladies Rares, en collaboration avec les centres maladies rares du CHU de Toulouse, organise une journée d'échanges et d'information autour de la transition vers l'âge adulte.</p><p>Sed'Occ France sera présente&nbsp;: venez rencontrer <strong>Pascale, Marjorie et Carine</strong>&nbsp;!</p><p><strong>Samedi 5 décembre 2026, de 10h à 17h30</strong><br>Café d'accueil dès 9h30 — venez en baskets&nbsp;!</p><p><strong>Centre d'Enseignement et de Congrès Pierre-Paul Riquet</strong><br>CHU Toulouse Purpan</p><p>Journée gratuite, inscription obligatoire : <a href=\"https://my.weezevent.com/journee-transition-ados-adultes\" target=\"_blank\">réservez votre entrée</a></p><div class=\"galerie-photos\" style=\"grid-template-columns:repeat(2,1fr);max-width:600px;margin:var(--spacing-xl) auto 0;\"><img src=\"images/evenements/journee-transition-ado-adulte-5-decembre-2026.jpg\" alt=\"Affiche Journée Transition Ado-Adulte\"><img src=\"images/evenements/journee-transition-ado-adulte-5-decembre-2026-programme.jpg\" alt=\"Programme de la journée du 5 décembre 2026\"></div>"
+  },
+  {
     "id": "journee-internationale-handicap-rangueil-2026",
     "title": "Journée Internationale du Handicap",
     "date": "3 décembre 2026",
