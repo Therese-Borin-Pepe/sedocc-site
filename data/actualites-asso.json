@@ -1,5 +1,20 @@
 [
   {
+    "id": "retour-journee-handicap-chiva-2026",
+    "title": "Journées du handicap : le CHIVA s'est mobilisé !",
+    "date": "1er et 3 décembre 2026",
+    "image": "images/actualites/chiva-handicap-equipe-1.jpg",
+    "gallery": [
+      { "src": "images/evenements/journee-handicap-chiva-2026.jpg", "alt": "Affiche des Journées du handicap, CHIVA 2026" },
+      { "src": "images/actualites/chiva-handicap-ambiance.jpg", "alt": "Ambiance des stands lors des Journées du handicap" },
+      { "src": "images/actualites/chiva-handicap-equipe-1.jpg", "alt": "L'équipe Sed'Occ France devant le stand d'information" },
+      { "src": "images/actualites/chiva-handicap-equipe-2.jpg", "alt": "L'équipe Sed'Occ France au CHIVA" }
+    ],
+    "content": "<p>Les 1er et 3 décembre 2026, le CHIVA a proposé deux journées d'échanges, de sensibilisation et de partage autour de l'inclusion, sur ses sites du Pays d'Olmes et de Saint-Jean-de-Verges.</p><h3>Au programme de ces temps forts</h3><ul><li>Exposition culturelle et concours de plume inclusive</li><li>Ateliers « Vis ma vie »&nbsp;: parcours canne, simulateur handicap, atelier sensoriel et parcours fauteuil</li><li>Jeux et animations</li><li>Stands d'information avec de nombreux partenaires (MDPH, APF, ADSEA09, ARS, Ariège Assistance, Communauté 360, PTSM09, ADAPEI09, APAJH09, APPM, EHPAD Belesta – Les Sapins d'Or, ainsi que le CHU de Rangueil)</li><li>Flash mob Zumba (avec l'association Bien ou Bien) et remise du prix de la Plume Inclusive 2026 par M.&nbsp;Douheret, Directeur du CHIVA, le 3 décembre à 14h30</li></ul><p>Bravo et merci à toutes les équipes, associations et partenaires mobilisés — dont le CHU de Rangueil — pour faire vivre ces moments de rencontre et de sensibilisation&nbsp;!</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:var(--spacing-xl);\"><video controls preload=\"metadata\" style=\"max-width:100%;width:420px;border-radius:10px;\" src=\"videos/chiva-handicap-ambiance.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-1.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-2.mp4\"></video></div>",
+    "link": "evenement.html?id=journee-handicap-chiva-2026",
+    "linkLabel": "Voir l'évènement"
+  },
+  {
     "id": "revision-2026-sed-hsd",
     "title": "Révision 2026 des SED et HSD : ce qu'il faut retenir",
     "date": "9 décembre 2026",
