@@ -170,7 +170,6 @@
                                 <div class="diaporama-container">${a.gallery.map((g, i) => `
                                     <div class="diaporama-slide${i === 0 ? ' active' : ''}">
                                         <img src="${g.src}" alt="${g.alt || a.title}">
-                                        ${g.alt ? `<div class="diaporama-caption">${g.alt}</div>` : ''}
                                     </div>`).join('')}
                                 </div>
                                 <button type="button" class="diaporama-btn diaporama-prev" aria-label="Photo précédente">&#10094;</button>
