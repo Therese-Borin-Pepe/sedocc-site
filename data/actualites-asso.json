@@ -52,6 +52,7 @@
     "title": "Nouveauté : des goodies Sed'Occ France sont disponibles !",
     "date": "5 novembre 2026",
     "image": "images/actualites/goodies-collage.jpg",
+    "galleryLayout": "thumbnails",
     "gallery": [
       { "src": "images/boutique/teeshirt-blanc.jpeg", "alt": "Tee-shirt Sed'Occ France blanc" },
       { "src": "images/boutique/teeshirt-noir.jpeg", "alt": "Tee-shirt Sed'Occ France noir" },
