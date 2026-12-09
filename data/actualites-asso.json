@@ -9,6 +9,20 @@
     "linkLabel": "S'inscrire à la visio"
   },
   {
+    "id": "retour-journee-transition-ado-adulte-2026",
+    "title": "Retour sur la journée de transition Enfants / Adultes",
+    "date": "5 décembre 2026",
+    "image": "images/actualites/retour-transition-ado-adulte-stand.jpg",
+    "gallery": [
+      { "src": "images/actualites/retour-transition-ado-adulte-stand.jpg", "alt": "Stand Sed'Occ France, avec Carine" },
+      { "src": "images/actualites/retour-transition-ado-adulte-ateliers.jpg", "alt": "Atelier créatif avec les jeunes participants" },
+      { "src": "images/actualites/retour-transition-ado-adulte-salle.jpg", "alt": "Temps d'échange en salle avec l'ensemble des participants" }
+    ],
+    "content": "<p>Sed'Occ France, représentée par <strong>Pascale</strong> et <strong>Carine</strong>, était présente à la journée de transition Enfants / Adultes, organisée par la Plateforme d'Expertise Maladies Rares du CHU de Toulouse.</p><p>Elles ont eu le plaisir de partager leur table avec <strong>Francette Descline</strong>, de l'<a href=\"https://www.afm-telethon.fr/\" target=\"_blank\">AFM-Téléthon</a>, pour une belle journée d'échanges et de solidarité.</p><p>Un grand merci aux organisateurs du CHU pour leur accueil chaleureux et leur enthousiasme face à notre présence.</p><p>Ces temps de rencontre sont essentiels pour accompagner au mieux les jeunes patients atteints du syndrome d'Ehlers-Danlos (SED) et leurs familles dans ce passage clé vers l'âge adulte.</p><p>Sed'Occ France est une association proche de vous. C'est grâce à vous qu'elle est née, et nous vous en sommes profondément reconnaissantes.</p><p>Continuez à nous soutenir dans nos beaux projets&nbsp;:</p><ul><li>APA (Activité Physique Adaptée)</li><li>Sophrologie</li><li>Théâtre d'improvisation</li><li>Cafés parole</li><li>Cure à Balaruc</li><li>Et notre précieuse collaboration avec Maladies Rares Occitanie&nbsp;!</li></ul>",
+    "link": "evenement.html?id=journee-transition-ado-adulte-2026",
+    "linkLabel": "Voir l'évènement"
+  },
+  {
     "id": "retour-journee-oscar-2026",
     "title": "Retour sur la journée de la filière OSCAR",
     "date": "27 novembre 2026",
