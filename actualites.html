@@ -159,9 +159,34 @@
             return false;
         }
 
+        // Convertit une date française ("13 novembre 2026", "Juillet 2025"...) en objet Date,
+        // pour trier les actualités de la plus récente à la plus ancienne (au lieu de l'ordre
+        // — non fiable — du fichier JSON).
+        const FR_MONTHS = { janvier: 0, février: 1, mars: 2, avril: 3, mai: 4, juin: 5, juillet: 6, août: 7, septembre: 8, octobre: 9, novembre: 10, décembre: 11 };
+        function parseFrDate(str) {
+            if (!str) return null;
+            let m = str.match(/(\d{1,2})\s+([a-zéûô]+)\s+(\d{4})/i);
+            if (m && m[2].toLowerCase() in FR_MONTHS) {
+                return new Date(parseInt(m[3], 10), FR_MONTHS[m[2].toLowerCase()], parseInt(m[1], 10));
+            }
+            m = str.match(/([a-zéûô]+)\s+(\d{4})/i);
+            if (m && m[1].toLowerCase() in FR_MONTHS) {
+                return new Date(parseInt(m[2], 10), FR_MONTHS[m[1].toLowerCase()], 1);
+            }
+            return null;
+        }
+
         fetch('data/actualites-asso.json')
             .then(r => r.json())
             .then(actus => {
+                actus.sort((a, b) => {
+                    const da = parseFrDate(a.date), db = parseFrDate(b.date);
+                    if (!da && !db) return 0;
+                    if (!da) return 1;
+                    if (!db) return -1;
+                    return db - da;
+                });
+
                 const grid = document.getElementById('actualites-grid');
                 if (!actus.length) {
                     grid.innerHTML = '<p style="text-align:center;color:#888;">Aucune actualité pour le moment.</p>';

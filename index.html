@@ -367,10 +367,19 @@
                 initCarousel(track);
             });
 
-        // Carrousel : Actualités de l'association (toutes, y compris les plus anciennes)
+        // Carrousel : Actualités de l'association (toutes, y compris les plus anciennes),
+        // triées de la plus récente à la plus ancienne.
         fetch('data/actualites-asso.json')
             .then(r => r.json())
             .then(actus => {
+                actus.sort((a, b) => {
+                    const da = parseFrDate(a.date), db = parseFrDate(b.date);
+                    if (!da && !db) return 0;
+                    if (!da) return 1;
+                    if (!db) return -1;
+                    return db - da;
+                });
+
                 const track = document.getElementById('actus-carousel');
                 if (!track) return;
                 if (!actus.length) {
