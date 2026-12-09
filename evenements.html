@@ -154,9 +154,36 @@
             return false;
         }
 
+        // Convertit une date française ("13 novembre 2026", "Juillet 2025", "1er et 3
+        // décembre 2026"...) en objet Date, pour trier les évènements du plus récent/proche
+        // au plus ancien (au lieu de l'ordre — non fiable — du fichier JSON).
+        const FR_MONTHS = { janvier: 0, février: 1, mars: 2, avril: 3, mai: 4, juin: 5, juillet: 6, août: 7, septembre: 8, octobre: 9, novembre: 10, décembre: 11 };
+        function parseFrDate(str) {
+            if (!str) return null;
+            let m = str.match(/(\d{1,2})\s+([a-zéûô]+)\s+(\d{4})/i);
+            if (m && m[2].toLowerCase() in FR_MONTHS) {
+                return new Date(parseInt(m[3], 10), FR_MONTHS[m[2].toLowerCase()], parseInt(m[1], 10));
+            }
+            m = str.match(/([a-zéûô]+)\s+(\d{4})/i);
+            if (m && m[1].toLowerCase() in FR_MONTHS) {
+                return new Date(parseInt(m[2], 10), FR_MONTHS[m[1].toLowerCase()], 1);
+            }
+            return null;
+        }
+
         fetch('data/evenements.json')
             .then(r => r.json())
             .then(evenements => {
+                // Les évènements sans date exploitable (activités récurrentes : "Tous les
+                // jeudis...") restent en tête, dans leur ordre d'origine ; les autres sont
+                // triés par date décroissante (le plus lointain/récent en premier). Le champ
+                // "highlight" n'a rien à voir avec l'ordre ici : il sert uniquement à choisir
+                // les évènements mis en avant sur la page d'accueil.
+                const undated = evenements.filter(e => !parseFrDate(e.date));
+                const dated = evenements.filter(e => parseFrDate(e.date));
+                dated.sort((a, b) => parseFrDate(b.date) - parseFrDate(a.date));
+                evenements = undated.concat(dated);
+
                 const grid = document.getElementById('evenements-grid');
                 grid.innerHTML = evenements.map(ev => {
                     const hasVideo = ev.content && ev.content.includes('<iframe');
