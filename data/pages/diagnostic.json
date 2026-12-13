@@ -4,8 +4,8 @@
     {
       "id": "diagnostic-intro",
       "title": "Le diagnostic du SED",
-      "image": "images/diagnostic-hero.png",
-      "content": "<div class=\"tab-with-image\"><div><p>Le diagnostic du Syndrome d'Ehlers-Danlos Non Vasculaire représente souvent un parcours complexe pour les patients et les professionnels de santé. Cette pathologie rare nécessite une approche diagnostique spécialisée et une connaissance approfondie de ses manifestations cliniques.</p><p>Un diagnostic précoce et précis permet une prise en charge adaptée, une amélioration de la qualité de vie des patients et un accompagnement optimal des familles. Les outils diagnostiques présentés ci-dessous ont été spécialement conçus pour faciliter cette démarche.</p></div><img src=\"images/diagnostic-hero.png\" alt=\"Diagnostic du SED\"></div>"
+      "image": "images/diagnostic-hero.jpg",
+      "content": "<div class=\"tab-with-image\"><div><p>Le diagnostic du Syndrome d'Ehlers-Danlos Non Vasculaire représente souvent un parcours complexe pour les patients et les professionnels de santé. Cette pathologie rare nécessite une approche diagnostique spécialisée et une connaissance approfondie de ses manifestations cliniques.</p><p>Un diagnostic précoce et précis permet une prise en charge adaptée, une amélioration de la qualité de vie des patients et un accompagnement optimal des familles. Les outils diagnostiques présentés ci-dessous ont été spécialement conçus pour faciliter cette démarche.</p></div><img loading=\"lazy\" src=\"images/diagnostic-hero.jpg\" alt=\"Diagnostic du SED\"></div>"
     },
     {
       "id": "documents-diagnostiques",

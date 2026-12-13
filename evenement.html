@@ -155,7 +155,7 @@
                         document.getElementById('event-title').textContent = ev.title;
                         document.title = ev.title + ' - SED\'OCC';
                         let html = `<p class="evenement-date">${ev.date}</p>`;
-                        html += `<div class="evenement-detail-image"><img src="${ev.image}" alt="${ev.title}"></div>`;
+                        html += `<div class="evenement-detail-image"><img loading="lazy" src="${ev.image}" alt="${ev.title}"></div>`;
                         if (ev.content) {
                             html += `<div class="evenement-text">${ev.content}</div>`;
                         }

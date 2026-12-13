@@ -195,7 +195,7 @@
                 grid.innerHTML = actus.map(a => `
                     <a href="actualite.html?id=${a.id}" class="evenement-card">
                         <div class="evenement-image${isLogoImage(a.image) ? ' logo-thumb' : ''}">
-                            ${a.image ? `<img src="${a.image}" alt="${a.title}">` : ''}
+                            ${a.image ? `<img loading="lazy" src="${a.image}" alt="${a.title}">` : ''}
                         </div>
                         <div class="evenement-info">
                             <span class="evenement-category">${a.date || 'Actualité'}</span>

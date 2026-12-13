@@ -190,7 +190,7 @@
                     return `
                     <a href="${ev.link || 'evenement.html?id=' + ev.id}" class="evenement-card">
                         <div class="evenement-image${isLogoImage(ev.image) ? ' logo-thumb' : ''}">
-                            <img src="${ev.image}" alt="${ev.title}">
+                            <img loading="lazy" src="${ev.image}" alt="${ev.title}">
                             ${ev.recurring ? '<span class="recurring-badge">Activité régulière</span>' : ''}
                             ${hasVideo ? '<div class="video-badge"><span>▶</span> Vidéo</div>' : ''}
                         </div>

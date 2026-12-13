@@ -39,7 +39,7 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <div class="logo">
-                <a href="index.html"><img src="images/logo.png" alt="SED'OCC France Logo"></a>
+                <a href="index.html"><img src="images/logo.png" alt="SED'OCC France Logo" width="485" height="500"></a>
             </div>
             <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
                 <span></span>
@@ -118,10 +118,10 @@
     <!-- Hero / Notre association -->
     <section class="hero" id="accueil">
         <div class="hero-banner-wrap">
-            <img src="images/banniere-fond.jpg" alt="Vue de Toulouse au coucher du soleil, le pont Saint-Pierre et le dôme de l'hôpital de la Grave." class="hero-banner-img">
+            <img src="images/banniere-fond.jpg" alt="Vue de Toulouse au coucher du soleil, le pont Saint-Pierre et le dôme de l'hôpital de la Grave." class="hero-banner-img" width="1920" height="710">
             <div class="hero-banner-overlay">
                 <div class="hero-banner-badge">
-                    <img src="images/logo.png" alt="SED'OCC France, Syndrome d'Ehlers-Danlos">
+                    <img src="images/logo.png" alt="SED'OCC France, Syndrome d'Ehlers-Danlos" width="485" height="500">
                 </div>
                 <div class="hero-banner-text">
                     <p class="hero-banner-mission">
@@ -191,10 +191,10 @@
                         </div>
                     </div>
                     <div class="mission-photos" id="mosaic-photos">
-                        <div class="mosaic-item"><img id="mosaic1-img" src="images/mosaic1.jpg" alt="SED'OCC France - Conférence" width="751" height="1000"></div>
-                        <div class="mosaic-item"><img id="mosaic2-img" src="images/mosaic2.jpg" alt="SED'OCC France - Exposition" width="1000" height="552"></div>
-                        <div class="mosaic-item"><img id="mosaic3-img" src="images/mosaic3.jpg" alt="SED'OCC France - Stand de sensibilisation" width="461" height="1000"></div>
-                        <div class="mosaic-item"><img id="mosaic4-img" src="images/mosaic4.jpg" alt="SED'OCC France - Intervention en école" width="751" height="1000"></div>
+                        <div class="mosaic-item"><img loading="lazy" id="mosaic1-img" src="images/mosaic1.jpg" alt="SED'OCC France - Conférence" width="751" height="1000"></div>
+                        <div class="mosaic-item"><img loading="lazy" id="mosaic2-img" src="images/mosaic2.jpg" alt="SED'OCC France - Exposition" width="1000" height="552"></div>
+                        <div class="mosaic-item"><img loading="lazy" id="mosaic3-img" src="images/mosaic3.jpg" alt="SED'OCC France - Stand de sensibilisation" width="461" height="1000"></div>
+                        <div class="mosaic-item"><img loading="lazy" id="mosaic4-img" src="images/mosaic4.jpg" alt="SED'OCC France - Intervention en école" width="751" height="1000"></div>
                     </div>
                 </div>
             </div>
@@ -209,9 +209,9 @@
                     </ul>
                 </div>
                 <div class="actions-grid">
-                    <div class="action-photo"><img id="action1-img" src="images/action1.jpg" alt="Action SED'OCC France - Sensibilisation" width="800" height="600"></div>
-                    <div class="action-photo"><img id="action2-img" src="images/action2.jpg" alt="Action SED'OCC France - Rencontre" width="300" height="225"></div>
-                    <div class="action-photo"><img id="action3-img" src="images/action3.jpg" alt="Action SED'OCC France - Formation" width="800" height="618"></div>
+                    <div class="action-photo"><img loading="lazy" id="action1-img" src="images/action1.jpg" alt="Action SED'OCC France - Sensibilisation" width="800" height="600"></div>
+                    <div class="action-photo"><img loading="lazy" id="action2-img" src="images/action2.jpg" alt="Action SED'OCC France - Rencontre" width="300" height="225"></div>
+                    <div class="action-photo"><img loading="lazy" id="action3-img" src="images/action3.jpg" alt="Action SED'OCC France - Formation" width="800" height="618"></div>
                 </div>
             </div>
 
@@ -267,7 +267,7 @@
         <div class="container">
             <div class="footer-top">
                 <div class="footer-brand">
-                    <img src="images/logo.png" alt="SED'OCC France Logo" class="footer-logo">
+                    <img src="images/logo.png" alt="SED'OCC France Logo" class="footer-logo" width="485" height="500">
                     <div>
                         <p class="footer-brand-title">SED'OCC France</p>
                         <p class="footer-brand-desc">Association loi 1901 dédiée au Syndrome d'Ehlers-Danlos en Occitanie : informer, soutenir, accompagner.</p>
@@ -358,7 +358,7 @@
                 }
                 track.innerHTML = items.map(e => `
                     <a href="${e.link || 'evenement.html?id=' + e.id}" class="carousel-card">
-                        ${e.image ? `<div class="carousel-card-image${isLogoImage(e.image) ? ' logo-thumb' : ''}"><img src="${e.image}" alt="${e.title}"></div>` : ''}
+                        ${e.image ? `<div class="carousel-card-image${isLogoImage(e.image) ? ' logo-thumb' : ''}"><img loading="lazy" src="${e.image}" alt="${e.title}"></div>` : ''}
                         <div class="carousel-card-info">
                             ${e.date ? `<span class="carousel-card-date">${e.date}</span>` : ''}
                             <h3>${e.title}</h3>
@@ -389,7 +389,7 @@
                 }
                 track.innerHTML = actus.map(a => `
                     <a href="actualite.html?id=${a.id}" class="carousel-card">
-                        ${a.image ? `<div class="carousel-card-image${isLogoImage(a.image) ? ' logo-thumb' : ''}"><img src="${a.image}" alt="${a.title}"></div>` : ''}
+                        ${a.image ? `<div class="carousel-card-image${isLogoImage(a.image) ? ' logo-thumb' : ''}"><img loading="lazy" src="${a.image}" alt="${a.title}"></div>` : ''}
                         <div class="carousel-card-info">
                             ${a.date ? `<span class="carousel-card-date">${a.date}</span>` : ''}
                             <h3>${a.title}</h3>
@@ -458,7 +458,7 @@
                 grid.innerHTML = equipe.map(m => {
                     let html = `<div class="team-member">
                         <div class="member-photo">
-                            <img src="${m.photo}" alt="${m.name}">
+                            <img loading="lazy" src="${m.photo}" alt="${m.name}">
                         </div>
                         <h3>${m.name}</h3>
                         <div class="member-role">${m.role}</div>
@@ -531,7 +531,7 @@
             const grid = document.getElementById('partners-grid');
             if (!grid) return;
             grid.innerHTML = partenaires.map(p => {
-                const img = `<img src="${p.image}" alt="${p.name}">`;
+                const img = `<img loading="lazy" src="${p.image}" alt="${p.name}">`;
                 const name = `<span class="partner-logo-name">${p.name}</span>`;
                 if (p.url) {
                     return `<div class="partner-logo"><a href="${p.url}" target="_blank">${img}${name}</a></div>`;
@@ -548,7 +548,7 @@
             const grid = document.getElementById('associations-grid');
             if (!grid) return;
             grid.innerHTML = associations.map(p => {
-                const img = `<img src="${p.image}" alt="${p.name}">`;
+                const img = `<img loading="lazy" src="${p.image}" alt="${p.name}">`;
                 const name = `<span class="partner-logo-name">${p.name}</span>`;
                 if (p.url) {
                     return `<div class="partner-logo"><a href="${p.url}" target="_blank">${img}${name}</a></div>`;

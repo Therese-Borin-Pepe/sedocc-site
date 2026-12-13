@@ -169,7 +169,7 @@
                             html += `<div class="diaporama" id="diaporama">
                                 <div class="diaporama-container">${a.gallery.map((g, i) => `
                                     <div class="diaporama-slide${i === 0 ? ' active' : ''}">
-                                        <img src="${g.src}" alt="${g.alt || a.title}">
+                                        <img loading="lazy" src="${g.src}" alt="${g.alt || a.title}">
                                     </div>`).join('')}
                                 </div>
                                 <button type="button" class="diaporama-btn diaporama-prev" aria-label="Photo précédente">&#10094;</button>
@@ -177,7 +177,7 @@
                                 <div class="diaporama-dots" id="diaporama-dots"></div>
                             </div>`;
                         } else if (a.image) {
-                            html += `<div class="evenement-detail-image"><img src="${a.image}" alt="${a.title}"></div>`;
+                            html += `<div class="evenement-detail-image"><img loading="lazy" src="${a.image}" alt="${a.title}"></div>`;
                         }
                         if (a.content) {
                             html += `<div class="evenement-text">${a.content}</div>`;
