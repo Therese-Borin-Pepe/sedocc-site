@@ -5,12 +5,24 @@
     "date": "1er et 3 décembre 2026",
     "image": "images/actualites/chiva-handicap-equipe-1.jpg",
     "gallery": [
-      { "src": "images/evenements/journee-handicap-chiva-2026.jpg", "alt": "Affiche des Journées du handicap, CHIVA 2026" },
-      { "src": "images/actualites/chiva-handicap-ambiance.jpg", "alt": "Ambiance des stands lors des Journées du handicap" },
-      { "src": "images/actualites/chiva-handicap-equipe-1.jpg", "alt": "Devant le stand d'information, aux Journées du handicap" },
-      { "src": "images/actualites/chiva-handicap-equipe-2.jpg", "alt": "Aux Journées du handicap, CHIVA 2026" }
+      {
+        "src": "images/evenements/journee-handicap-chiva-2026.jpg",
+        "alt": "Affiche des Journées du handicap, CHIVA 2026"
+      },
+      {
+        "src": "images/actualites/chiva-handicap-ambiance.jpg",
+        "alt": "Ambiance des stands lors des Journées du handicap"
+      },
+      {
+        "src": "images/actualites/chiva-handicap-equipe-1.jpg",
+        "alt": "Devant le stand d'information, aux Journées du handicap"
+      },
+      {
+        "src": "images/actualites/chiva-handicap-equipe-2.jpg",
+        "alt": "Aux Journées du handicap, CHIVA 2026"
+      }
     ],
-    "content": "<p>Les 1er et 3 décembre 2026, le CHIVA a proposé deux journées d'échanges, de sensibilisation et de partage autour de l'inclusion, sur ses sites du Pays d'Olmes et de Saint-Jean-de-Verges.</p><h3>Au programme de ces temps forts</h3><ul><li>Exposition culturelle et concours de plume inclusive</li><li>Ateliers « Vis ma vie »&nbsp;: parcours canne, simulateur handicap, atelier sensoriel et parcours fauteuil</li><li>Jeux et animations</li><li>Stands d'information avec de nombreux partenaires (MDPH, APF, ADSEA09, ARS, Ariège Assistance, Communauté 360, PTSM09, ADAPEI09, APAJH09, APPM, EHPAD Belesta – Les Sapins d'Or, ainsi que le CHU de Rangueil)</li><li>Flash mob Zumba (avec l'association Bien ou Bien) et remise du prix de la Plume Inclusive 2026 par M.&nbsp;Douheret, Directeur du CHIVA, le 3 décembre à 14h30</li></ul><p>Bravo et merci à toutes les équipes, associations et partenaires mobilisés — dont le CHU de Rangueil — pour faire vivre ces moments de rencontre et de sensibilisation&nbsp;!</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:var(--spacing-xl);\"><video controls preload=\"metadata\" style=\"max-width:100%;width:420px;border-radius:10px;\" src=\"videos/chiva-handicap-ambiance.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-1.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-2.mp4\"></video></div>",
+    "content": "<p>Les 1er et 3 décembre 2026, le CHIVA a proposé deux journées d'échanges, de sensibilisation et de partage autour de l'inclusion, sur ses sites du Pays d'Olmes et de Saint-Jean-de-Verges.</p><p>Sed'Occ France était représentée par Vérone Delamarche, notre correspondante Ariège.</p><h3>Au programme de ces temps forts</h3><ul><li>Exposition culturelle et concours de plume inclusive</li><li>Ateliers « Vis ma vie »&nbsp;: parcours canne, simulateur handicap, atelier sensoriel et parcours fauteuil</li><li>Jeux et animations</li><li>Stands d'information avec de nombreux partenaires (MDPH, APF, ADSEA09, ARS, Ariège Assistance, Communauté 360, PTSM09, ADAPEI09, APAJH09, APPM, EHPAD Belesta – Les Sapins d'Or, ainsi que le CHU de Rangueil)</li><li>Flash mob Zumba (avec l'association Bien ou Bien) et remise du prix de la Plume Inclusive 2026 par M.&nbsp;Douheret, Directeur du CHIVA, le 3 décembre à 14h30</li></ul><p>Bravo et merci à toutes les équipes, associations et partenaires mobilisés — dont le CHU de Rangueil — pour faire vivre ces moments de rencontre et de sensibilisation&nbsp;!</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:var(--spacing-xl);\"><video controls preload=\"metadata\" style=\"max-width:100%;width:420px;border-radius:10px;\" src=\"videos/chiva-handicap-ambiance.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-1.mp4\"></video><video controls preload=\"metadata\" style=\"max-width:100%;width:220px;border-radius:10px;\" src=\"videos/chiva-handicap-simulateur-2.mp4\"></video></div>",
     "link": "evenement.html?id=journee-handicap-chiva-2026",
     "linkLabel": "Voir l'évènement"
   },
@@ -29,10 +41,22 @@
     "date": "5 décembre 2026",
     "image": "images/actualites/retour-transition-ado-adulte-stand.jpg",
     "gallery": [
-      { "src": "images/actualites/retour-transition-ado-adulte-stand.jpg", "alt": "Stand Sed'Occ France, avec Pascale" },
-      { "src": "images/actualites/retour-transition-ado-adulte-ateliers.jpg", "alt": "Atelier créatif avec les jeunes participants" },
-      { "src": "images/actualites/retour-transition-ado-adulte-salle.jpg", "alt": "Temps d'échange en salle avec l'ensemble des participants" },
-      { "src": "images/actualites/retour-transition-ado-adulte-programme.jpg", "alt": "Présentation du projet d'espace dédié aux jeunes" }
+      {
+        "src": "images/actualites/retour-transition-ado-adulte-stand.jpg",
+        "alt": "Stand Sed'Occ France, avec Pascale"
+      },
+      {
+        "src": "images/actualites/retour-transition-ado-adulte-ateliers.jpg",
+        "alt": "Atelier créatif avec les jeunes participants"
+      },
+      {
+        "src": "images/actualites/retour-transition-ado-adulte-salle.jpg",
+        "alt": "Temps d'échange en salle avec l'ensemble des participants"
+      },
+      {
+        "src": "images/actualites/retour-transition-ado-adulte-programme.jpg",
+        "alt": "Présentation du projet d'espace dédié aux jeunes"
+      }
     ],
     "content": "<p>Sed'Occ France, représentée par <strong>Pascale</strong> et <strong>Carine</strong>, était présente à la journée de transition Enfants / Adultes, organisée par la Plateforme d'Expertise Maladies Rares du CHU de Toulouse.</p><p>Elles ont eu le plaisir de partager leur table avec <strong>Francette Descline</strong>, de l'<a href=\"https://www.afm-telethon.fr/\" target=\"_blank\">AFM-Téléthon</a>, pour une belle journée d'échanges et de solidarité.</p><p>Un grand merci aux organisateurs du CHU pour leur accueil chaleureux et leur enthousiasme face à notre présence.</p><p>Ces temps de rencontre sont essentiels pour accompagner au mieux les jeunes patients atteints du syndrome d'Ehlers-Danlos (SED) et leurs familles dans ce passage clé vers l'âge adulte.</p><p>Sed'Occ France est une association proche de vous. C'est grâce à vous qu'elle est née, et nous vous en sommes profondément reconnaissantes.</p><p>Continuez à nous soutenir dans nos beaux projets&nbsp;:</p><ul><li>APA (Activité Physique Adaptée)</li><li>Sophrologie</li><li>Théâtre d'improvisation</li><li>Cafés parole</li><li>Cure à Balaruc</li><li>Et notre précieuse collaboration avec Maladies Rares Occitanie&nbsp;!</li></ul>",
     "link": "evenement.html?id=journee-transition-ado-adulte-2026",
@@ -54,14 +78,38 @@
     "image": "images/actualites/goodies-collage.jpg",
     "galleryLayout": "thumbnails",
     "gallery": [
-      { "src": "images/boutique/teeshirt-blanc.jpeg", "alt": "Tee-shirt Sed'Occ France blanc" },
-      { "src": "images/boutique/teeshirt-noir.jpeg", "alt": "Tee-shirt Sed'Occ France noir" },
-      { "src": "images/boutique/teeshirt-sable.jpeg", "alt": "Tee-shirt Sed'Occ France sable" },
-      { "src": "images/boutique/sweat-blanc.jpeg", "alt": "Sweat à capuche Sed'Occ France blanc" },
-      { "src": "images/boutique/sweat-noir.jpeg", "alt": "Sweat à capuche Sed'Occ France noir" },
-      { "src": "images/boutique/sweat-sable.jpeg", "alt": "Sweat à capuche Sed'Occ France sable" },
-      { "src": "images/boutique/tote-bag.jpeg", "alt": "Tote bag Sed'Occ France" },
-      { "src": "images/boutique/mug.jpeg", "alt": "Eco-cup Sed'Occ France" }
+      {
+        "src": "images/boutique/teeshirt-blanc.jpeg",
+        "alt": "Tee-shirt Sed'Occ France blanc"
+      },
+      {
+        "src": "images/boutique/teeshirt-noir.jpeg",
+        "alt": "Tee-shirt Sed'Occ France noir"
+      },
+      {
+        "src": "images/boutique/teeshirt-sable.jpeg",
+        "alt": "Tee-shirt Sed'Occ France sable"
+      },
+      {
+        "src": "images/boutique/sweat-blanc.jpeg",
+        "alt": "Sweat à capuche Sed'Occ France blanc"
+      },
+      {
+        "src": "images/boutique/sweat-noir.jpeg",
+        "alt": "Sweat à capuche Sed'Occ France noir"
+      },
+      {
+        "src": "images/boutique/sweat-sable.jpeg",
+        "alt": "Sweat à capuche Sed'Occ France sable"
+      },
+      {
+        "src": "images/boutique/tote-bag.jpeg",
+        "alt": "Tote bag Sed'Occ France"
+      },
+      {
+        "src": "images/boutique/mug.jpeg",
+        "alt": "Eco-cup Sed'Occ France"
+      }
     ],
     "content": "<p>Affichez vos couleurs zébrées au quotidien ! Notre boutique en ligne sur HelloAsso propose désormais des goodies à l'effigie de Sed'Occ France : tee-shirt 100% coton (15€), sweat zippé à capuche (28€), eco cup (2€) et tote bag (3,50€), en plusieurs tailles (du XS au 2XL) et coloris (blanc, noir, sable).</p><p><strong>Les commandes sont groupées et passées une fois par mois</strong>, à la fin du mois. Commandez avant la clôture pour être inclus dans la prochaine fournée&nbsp;! Comptez ensuite environ un mois de délai avant réception.</p><p>Chaque achat soutient directement les actions de l'association : informer, accompagner et sensibiliser autour du syndrome d'Ehlers-Danlos.</p><p>Merci à <strong><a href=\"https://baless.fr/\" target=\"_blank\">Baless Personnalisation</a></strong>, entreprise toulousaine, pour son accompagnement sur ce projet.</p>",
     "link": "boutique.html",
