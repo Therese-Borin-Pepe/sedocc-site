@@ -147,7 +147,7 @@
         const eventId = params.get('id');
 
         if (eventId) {
-            fetch('data/evenements.json')
+            fetch('data/evenements.json?v=' + Date.now())
                 .then(r => r.json())
                 .then(evenements => {
                     const ev = evenements.find(e => e.id === eventId);
