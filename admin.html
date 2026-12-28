@@ -4331,7 +4331,7 @@ function drawVisuel(ctx, fmt, style) {
         const cb = document.querySelector('#vis-logos-partenaires input[value="' + p.key + '"]');
         return cb && cb.checked && partnerLogoImages[p.key];
     });
-    const footerReserve = (showReseaux ? 155 : 55) * scale;
+    const footerReserve = (showReseaux ? 90 : 55) * scale;
 
     // Zèbre du décor "Café Parole" : posé APRÈS le texte, centré, jamais avant — comme ça il ne
     // peut jamais chevaucher le titre/date/lieu quelle que soit leur longueur. Toujours affiché
@@ -4355,10 +4355,13 @@ function drawVisuel(ctx, fmt, style) {
     }
 
     // Le pied de page reste collé en bas si tout tient ; sinon il descend sous le contenu
-    // (plutôt que de le chevaucher), au prix d'un léger débord accepté pour les cas extrêmes.
+    // (plutôt que de le chevaucher). On le plafonne juste avant le bord bas du canvas : un
+    // texte très long peut donc chevaucher légèrement le zèbre/contenu dans ce cas extrême,
+    // mais le pied de page (site + réseaux) reste toujours entièrement visible, jamais coupé.
     // 118*scale = marge de sécurité pour que le HAUT des icônes (qui dépassent de 72+25px
     // au-dessus de ce point d'ancrage) reste toujours sous le texte, pas seulement son point d'ancrage.
-    const footerBase = Math.max(H - padY * 0.45, contentBottomY + (decorCafeOn ? decorRowGap : 0) + 118 * scale);
+    let footerBase = Math.max(H - padY * 0.45, contentBottomY + (decorCafeOn ? decorRowGap : 0) + 118 * scale);
+    footerBase = Math.min(footerBase, H - 18 * scale);
     if (activePartnerLogos.length) {
         const logoH = 80 * scale;
         const gap2 = 36 * scale;
@@ -4390,44 +4393,39 @@ function drawVisuel(ctx, fmt, style) {
         });
     }
 
-    // ----- Pied : URL + icônes réseaux sociaux -----
-
-    // Site web sedocc.fr
-    ctx.fillStyle = colorAccent;
+    // ----- Pied : URL + icônes réseaux sociaux, sur une seule ligne (site + Facebook + Instagram
+    // côte à côte) pour gagner de la hauteur plutôt que d'empiler "sedocc.fr" sous les icônes. -----
     ctx.font = 'bold ' + (28 * scale) + 'px Poppins, sans-serif';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'bottom';
-    ctx.fillText('sedocc.fr', W / 2, footerBase);
+    const iconSize = 44 * scale;
+    const itemGap = 32 * scale;
+    const fbHandle = 'SedOcc';
+    const igHandle = '@sed_occ31';
 
-    // Icônes réseaux sociaux — plus grandes et plus visibles
-    // (positionnées AU-DESSUS de "sedocc.fr", pas en dessous : un "+" ici les poussait hors canvas)
+    const siteW = ctx.measureText('sedocc.fr').width;
+    const fbW = iconSize + 14 * scale + ctx.measureText(fbHandle).width;
+    const igW = iconSize + 14 * scale + ctx.measureText(igHandle).width;
+    const totalFooterW = siteW + (showReseaux ? itemGap + fbW + itemGap + igW : 0);
+
+    // Centre vertical commun à tous les éléments de la ligne, dont le bas reste à footerBase
+    // (comme avant) pour ne jamais déborder du canvas.
+    const footerY = footerBase - (showReseaux ? iconSize / 2 : 0);
+    let fx = (W - totalFooterW) / 2;
+
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = colorAccent;
+    ctx.fillText('sedocc.fr', fx, footerY);
+    fx += siteW + itemGap;
+
     if (showReseaux) {
-        const iconY = footerBase - 72 * scale;
-        const iconSize = 50 * scale; // plus grand que la version d'origine (36) mais resserré
-        const fbHandle = 'SedOcc';
-        const igHandle = '@sed_occ31';
-
-        ctx.font = 'bold ' + (28 * scale) + 'px Poppins, sans-serif';
-        ctx.textAlign = 'left';
-        ctx.textBaseline = 'middle';
-
-        // Calcul largeur totale pour centrer
-        const fbW = iconSize + 14 * scale + ctx.measureText(fbHandle).width;
-        const igW = iconSize + 14 * scale + ctx.measureText(igHandle).width;
-        const gap = 60 * scale;
-        const totalW = fbW + gap + igW;
-        let xPos = (W - totalW) / 2;
-
-        // Facebook
-        drawFacebookIcon(ctx, xPos, iconY - iconSize / 2, iconSize, colorPrimary);
+        drawFacebookIcon(ctx, fx, footerY - iconSize / 2, iconSize, colorPrimary);
         ctx.fillStyle = colorPrimary;
-        ctx.fillText(fbHandle, xPos + iconSize + 14 * scale, iconY);
-        xPos += fbW + gap;
+        ctx.fillText(fbHandle, fx + iconSize + 14 * scale, footerY);
+        fx += fbW + itemGap;
 
-        // Instagram
-        drawInstagramIcon(ctx, xPos, iconY - iconSize / 2, iconSize, colorPrimary);
+        drawInstagramIcon(ctx, fx, footerY - iconSize / 2, iconSize, colorPrimary);
         ctx.fillStyle = colorPrimary;
-        ctx.fillText(igHandle, xPos + iconSize + 14 * scale, iconY);
+        ctx.fillText(igHandle, fx + iconSize + 14 * scale, footerY);
     }
 }
 
