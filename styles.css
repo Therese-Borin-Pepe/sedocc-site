@@ -3300,6 +3300,14 @@ a.evenement-card:hover {
     box-shadow: var(--shadow-md);
 }
 
+.actu-partners-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    margin: 0 auto var(--spacing-xl);
+}
+
 .actu-gallery-carousel {
     margin-bottom: var(--spacing-xl);
 }

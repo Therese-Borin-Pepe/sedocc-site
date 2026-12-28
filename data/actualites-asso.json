@@ -1,5 +1,27 @@
 [
   {
+    "id": "collaboration-au-fil-du-corps-sed-and-co",
+    "title": "Nouvelle collaboration avec Au fil du corps et Sed and Co",
+    "date": "28 décembre 2026",
+    "image": "images/actualites/logos-au-fil-du-corps-sed-and-co.jpg",
+    "galleryLayout": "partners",
+    "gallery": [
+      {
+        "src": "images/partners/au-fil-du-corps.jpg",
+        "alt": "Logo de l'association Au fil du corps",
+        "name": "Au fil du corps",
+        "url": "https://www.instagram.com/aufilducorpssedandco/"
+      },
+      {
+        "src": "images/partners/sed-and-co.jpg",
+        "alt": "Logo de l'association Sed and Co",
+        "name": "Sed and Co",
+        "url": "https://sed-gastro-ncie.org/"
+      }
+    ],
+    "content": "<p>Ensemble, pour mieux faire connaître et accompagner des parcours souvent invisibles.</p><p>Chez Sed'Occ France, nous sommes fières d'annoncer une nouvelle collaboration avec <strong>Au fil du corps</strong> et <strong>Sed and Co</strong>.</p><p>Les syndromes d'Ehlers-Danlos (SED) et la gastroparésie s'entrecroisent fréquemment dans le quotidien des patients, avec des errances diagnostiques encore trop longues, des douleurs complexes et un besoin urgent de coordination médicale et humaine.</p><p>En unissant nos forces, notre objectif est clair&nbsp;:</p><ul><li>Sensibiliser le grand public et les professionnels de santé aux liens entre SED et troubles digestifs sévères.</li><li>Partager des ressources fiables et accessibles pour mieux comprendre les symptômes et les parcours de soins.</li><li>Soutenir et relier les personnes concernées et leurs proches, localement et nationalement.</li><li>Porter une voix collective pour faire évoluer la reconnaissance et la prise en charge.</li></ul><p>Merci aux équipes et bénévoles de Au fil du corps et Sed and Co pour leur engagement. Hâte de vous présenter nos premières actions communes très prochainement&nbsp;!</p>"
+  },
+  {
     "id": "retour-journee-handicap-chiva-2026",
     "title": "Journées du handicap : le CHIVA s'est mobilisé !",
     "date": "1er et 3 décembre 2026",

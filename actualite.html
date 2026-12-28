@@ -155,7 +155,10 @@
                         document.getElementById('actu-title').textContent = a.title;
                         document.title = a.title + ' - SED\'OCC';
                         let html = `<p class="evenement-date">${a.date || ''}</p>`;
-                        if (a.gallery && a.gallery.length && a.galleryLayout === 'thumbnails') {
+                        const isPartnersLayout = a.gallery && a.gallery.length && a.galleryLayout === 'partners';
+                        if (isPartnersLayout) {
+                            // Les logos sont affichés après le texte, pas en tête d'article.
+                        } else if (a.gallery && a.gallery.length && a.galleryLayout === 'thumbnails') {
                             html += `<div class="actu-gallery-carousel">
                                 <div class="carousel-wrap">
                                     <button type="button" class="carousel-arrow carousel-arrow-prev" data-target="actu-gallery-track" aria-label="Précédent">&#8249;</button>
@@ -181,6 +184,13 @@
                         }
                         if (a.content) {
                             html += `<div class="evenement-text">${a.content}</div>`;
+                        }
+                        if (isPartnersLayout) {
+                            html += `<div class="actu-partners-row">${a.gallery.map(g => {
+                                const card = `<img loading="lazy" src="${g.src}" alt="${g.alt || a.title}"><span class="partner-logo-name">${g.name || ''}</span>`;
+                                return `<div class="partner-logo">${g.url ? `<a href="${g.url}" target="_blank" rel="noopener">${card}</a>` : card}</div>`;
+                            }).join('')}
+                            </div>`;
                         }
                         if (a.link) {
                             html += `<p><a href="${a.link}" target="_blank" rel="noopener" class="actualite-asso-link">${a.linkLabel || 'En savoir plus'} &rarr;</a></p>`;

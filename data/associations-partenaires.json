@@ -16,5 +16,17 @@
     "name": "Vivre avec le Syndrome de POTS",
     "image": "images/partners/vivre-avec-le-syndrome-de-pots.jpg",
     "url": "https://www.syndrome-pots.fr/"
+  },
+  {
+    "id": "au-fil-du-corps",
+    "name": "Au fil du corps",
+    "image": "images/partners/au-fil-du-corps.jpg",
+    "url": "https://www.instagram.com/aufilducorpssedandco/"
+  },
+  {
+    "id": "sed-and-co",
+    "name": "Sed and Co",
+    "image": "images/partners/sed-and-co.jpg",
+    "url": "https://sed-gastro-ncie.org/"
   }
 ]
